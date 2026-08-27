@@ -1,0 +1,196 @@
+/* ==========================================================================
+   NEXTSTEP NAVIGATOR — ANIMATIONS STYLESHEET (animations.css)
+   Fluid Transitions, 3D Transforms, Glow Keyframes & Micro-Interactions
+   ========================================================================== */
+
+/* --- 1. KEYFRAME DEFINITIONS --- */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.08);
+  }
+  70% {
+    transform: scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes glowPulse {
+  0% {
+    box-shadow: 0 4px 18px rgba(0, 212, 255, 0.35);
+  }
+  50% {
+    box-shadow: 0 6px 28px rgba(0, 212, 255, 0.65), 0 0 20px rgba(123, 45, 255, 0.5);
+  }
+  100% {
+    box-shadow: 0 4px 18px rgba(0, 212, 255, 0.35);
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes floatSlow {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-6px); }
+  40%, 80% { transform: translateX(6px); }
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* --- 2. PAGE TRANSITIONS --- */
+.page-enter {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.35s ease, transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.page-active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* --- 3. UTILITY ANIMATION CLASSES --- */
+.fadeIn {
+  animation: fadeIn 0.4s ease forwards;
+}
+
+.fadeInUp {
+  animation: fadeInUp 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.bounceIn {
+  animation: bounceIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+.float-item {
+  animation: floatSlow 4s ease-in-out infinite;
+}
+
+.shake-error {
+  animation: shake 0.4s ease;
+}
+
+/* --- 4. STAGGERED ENTRANCES --- */
+.stagger-1 { animation: fadeInUp 0.4s ease 0.05s forwards; opacity: 0; }
+.stagger-2 { animation: fadeInUp 0.4s ease 0.12s forwards; opacity: 0; }
+.stagger-3 { animation: fadeInUp 0.4s ease 0.19s forwards; opacity: 0; }
+.stagger-4 { animation: fadeInUp 0.4s ease 0.26s forwards; opacity: 0; }
+.stagger-5 { animation: fadeInUp 0.4s ease 0.33s forwards; opacity: 0; }
+.stagger-6 { animation: fadeInUp 0.4s ease 0.40s forwards; opacity: 0; }
+
+/* --- 5. TYPEWRITER EFFECT --- */
+.typewriter {
+  display: inline-block;
+  overflow: hidden;
+  border-right: 3px solid var(--accent-cyan);
+  white-space: nowrap;
+  animation: typing 2.2s steps(20, end), blink-caret 0.75s step-end infinite;
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink-caret {
+  from, to { border-color: transparent; }
+  50% { border-color: var(--accent-cyan); }
+}
+
+@media (max-width: 650px) {
+  .typewriter {
+    white-space: normal;
+    border-right: none;
+    animation: none;
+    width: auto;
+  }
+}
+
+/* --- 6. ACCESSIBILITY / PREFERS-REDUCED-MOTION --- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

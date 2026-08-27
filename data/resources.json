@@ -1,0 +1,448 @@
+[
+  {
+    "id": 1,
+    "title": "The Definitive 2025 Stream Matrix for Pakistani Students (FSc vs ICS vs I.Com)",
+    "description": "In-depth guide comparing FSc Pre-Engineering, Pre-Medical, ICS, and Commerce with 10-year job growth forecasts and entrance exams (ECAT, MDCAT, NUST, FAST).",
+    "type": "article",
+    "category": "Career Planning",
+    "url": "#article-1",
+    "icon": "📰",
+    "color": "#00d4ff",
+    "userTypes": [
+      "student",
+      "graduate"
+    ],
+    "tags": [
+      "fsc",
+      "matric",
+      "career",
+      "pakistan-education"
+    ],
+    "featured": true,
+    "cover": "assets/images/resources/handbook_cover.svg"
+  },
+  {
+    "id": 2,
+    "title": "Mastering the STAR Technique for Multinational & Remote Interviews",
+    "description": "How Pakistani graduates can structure Situation, Task, Action, and Result to showcase leadership in competitive job rounds.",
+    "type": "article",
+    "category": "Interview Mastery",
+    "url": "#article-2",
+    "icon": "📰",
+    "color": "#ff6b35",
+    "userTypes": [
+      "graduate",
+      "professional"
+    ],
+    "tags": [
+      "interview",
+      "star-method",
+      "jobs",
+      "prep"
+    ],
+    "featured": false,
+    "cover": "assets/images/resources/study_abroad_cover.svg"
+  },
+  {
+    "id": 3,
+    "title": "Earning in USD: Complete Guide to Remote Software & Freelance Careers from Pakistan",
+    "description": "Why remote full-stack engineering, cybersecurity, and UI/UX design offer 5x-10x compensation advantages for Pakistani professionals.",
+    "type": "article",
+    "category": "Industry Trends",
+    "url": "#article-3",
+    "icon": "📰",
+    "color": "#7b2dff",
+    "userTypes": [
+      "graduate",
+      "professional"
+    ],
+    "tags": [
+      "remote-work",
+      "usd",
+      "freelancing",
+      "tech-export"
+    ],
+    "featured": false,
+    "cover": "assets/images/resources/coding_interview.svg"
+  },
+  {
+    "id": 4,
+    "title": "How to Build a High-Impact Personal Brand on LinkedIn in Pakistan",
+    "description": "Actionable 30-day framework to optimize your profile, publish thought leadership, and attract top recruiters from Karachi, Lahore, and Islamabad.",
+    "type": "article",
+    "category": "Networking",
+    "url": "#article-4",
+    "icon": "📰",
+    "color": "#00ff88",
+    "userTypes": [
+      "student",
+      "graduate",
+      "professional"
+    ],
+    "tags": [
+      "linkedin",
+      "branding",
+      "networking",
+      "jobs"
+    ],
+    "featured": false,
+    "cover": "assets/images/resources/financial_modeling.svg"
+  },
+  {
+    "id": 5,
+    "title": "How to Transition into Tech & Software Development in Pakistan (Without a CS Degree)",
+    "description": "Tactical roadmap for engineers, business, and humanities graduates to build coding portfolios, complete bootcamps, and land software roles.",
+    "type": "article",
+    "category": "Career Transition",
+    "url": "#article-5",
+    "icon": "📰",
+    "color": "#ff2d78",
+    "userTypes": [
+      "professional"
+    ],
+    "tags": [
+      "career-switch",
+      "bootcamp",
+      "transition",
+      "tech"
+    ],
+    "featured": false,
+    "cover": "assets/images/resources/css_guide.svg"
+  },
+  {
+    "id": 6,
+    "title": "NextStep Career Compass: Pakistan Edition (150-Page Guidebook)",
+    "description": "Our flagship digital eBook covering 50+ Pakistani career roadmaps, salary insights, HEC recognized university ratings, and skill matrices.",
+    "type": "ebook",
+    "category": "Career Planning",
+    "url": "#ebook-1",
+    "icon": "📖",
+    "color": "#00d4ff",
+    "userTypes": [
+      "student",
+      "graduate",
+      "professional"
+    ],
+    "tags": [
+      "guidebook",
+      "ebook",
+      "pakistan",
+      "handbook"
+    ],
+    "featured": true,
+    "cover": "assets/images/resources/handbook_cover.svg"
+  },
+  {
+    "id": 7,
+    "title": "The Global Study Abroad Master Blueprint for Pakistani Students",
+    "description": "Comprehensive scholarship guide for Fulbright (USA), Chevening (UK), DAAD (Germany), and Erasmus Mundus (Europe) with SOP templates.",
+    "type": "ebook",
+    "category": "Higher Education",
+    "url": "#ebook-2",
+    "icon": "📖",
+    "color": "#7b2dff",
+    "userTypes": [
+      "student",
+      "graduate"
+    ],
+    "tags": [
+      "study-abroad",
+      "fulbright",
+      "chevening",
+      "germany"
+    ],
+    "featured": false,
+    "cover": "assets/images/resources/study_abroad_cover.svg"
+  },
+  {
+    "id": 8,
+    "title": "Cracking the Software Engineering & System Design Interview in Pakistan",
+    "description": "Curated guide to essential data structures, algorithms, microservices, and live technical coding tests.",
+    "type": "ebook",
+    "category": "Technology",
+    "url": "#ebook-3",
+    "icon": "📖",
+    "color": "#00ff88",
+    "userTypes": [
+      "graduate",
+      "professional"
+    ],
+    "tags": [
+      "coding",
+      "software",
+      "dsa",
+      "interview"
+    ],
+    "featured": false,
+    "cover": "assets/images/resources/coding_interview.svg"
+  },
+  {
+    "id": 9,
+    "title": "Financial Modeling & Pakistan Stock Exchange (PSX) Valuation Handbook",
+    "description": "Practical Excel-based handbook for Discounted Cash Flow (DCF), Sukuk bond pricing, and startup venture valuation in Pakistan.",
+    "type": "ebook",
+    "category": "Finance",
+    "url": "#ebook-4",
+    "icon": "📖",
+    "color": "#ff6b35",
+    "userTypes": [
+      "graduate",
+      "professional"
+    ],
+    "tags": [
+      "finance",
+      "psx",
+      "valuation",
+      "excel"
+    ],
+    "featured": false,
+    "cover": "assets/images/resources/financial_modeling.svg"
+  },
+  {
+    "id": 10,
+    "title": "The Comprehensive CSS Examination Preparation Blueprint",
+    "description": "Strategic syllabus guide, English essay mastery, current affairs analysis, and psychological interview techniques for FPSC CSS aspirants.",
+    "type": "ebook",
+    "category": "Civil Services",
+    "url": "#ebook-5",
+    "icon": "📖",
+    "color": "#a855f7",
+    "userTypes": [
+      "student",
+      "graduate",
+      "professional"
+    ],
+    "tags": [
+      "css",
+      "fpsc",
+      "pas",
+      "civil-services"
+    ],
+    "featured": false,
+    "cover": "assets/images/resources/css_guide.svg"
+  },
+  {
+    "id": 11,
+    "title": "Pre-Interview 24-Hour Readiness Checklist",
+    "description": "Interactive verification list for company research, STAR behavioral stories, portfolio links, and professional dress code.",
+    "type": "checklist",
+    "category": "Interview Prep",
+    "url": "#checklist-1",
+    "icon": "✅",
+    "color": "#00ff88",
+    "userTypes": [
+      "graduate",
+      "professional"
+    ],
+    "tags": [
+      "checklist",
+      "interview",
+      "readiness",
+      "prep"
+    ],
+    "featured": false,
+    "cover": "assets/images/resources/handbook_cover.svg"
+  },
+  {
+    "id": 12,
+    "title": "ATS-Compliant Pakistani & Global Resume Audit (25 Points)",
+    "description": "Ensure your single-page CV passes modern Applicant Tracking Systems with proper keyword formatting and quantified impact.",
+    "type": "checklist",
+    "category": "Resume Guidelines",
+    "url": "#checklist-2",
+    "icon": "✅",
+    "color": "#00d4ff",
+    "userTypes": [
+      "student",
+      "graduate",
+      "professional"
+    ],
+    "tags": [
+      "resume",
+      "ats",
+      "cv",
+      "checklist"
+    ],
+    "featured": false,
+    "cover": "assets/images/resources/study_abroad_cover.svg"
+  },
+  {
+    "id": 13,
+    "title": "Post-Matric / O-Level Stream Selection Decision Scorecard",
+    "description": "Step-by-step 15-question evaluation matrix for students and parents to choose between Pre-Medical, Pre-Engineering, ICS, and Commerce.",
+    "type": "checklist",
+    "category": "Academic Stream",
+    "url": "#checklist-3",
+    "icon": "✅",
+    "color": "#ff2d78",
+    "userTypes": [
+      "student"
+    ],
+    "tags": [
+      "matric",
+      "o-level",
+      "stream",
+      "checklist"
+    ],
+    "featured": false,
+    "cover": "assets/images/resources/coding_interview.svg"
+  },
+  {
+    "id": 14,
+    "title": "Study Abroad Visa & Document Dossier Checklist (Pakistan)",
+    "description": "Never miss a requirement: HEC degree attestations, bank statement affidavits, SOP, IELTS score reports, and embassy appointments.",
+    "type": "checklist",
+    "category": "Study Abroad",
+    "url": "#checklist-4",
+    "icon": "✅",
+    "color": "#7b2dff",
+    "userTypes": [
+      "student",
+      "graduate"
+    ],
+    "tags": [
+      "visa",
+      "hec",
+      "study-abroad",
+      "checklist"
+    ],
+    "featured": false,
+    "cover": "assets/images/resources/financial_modeling.svg"
+  },
+  {
+    "id": 15,
+    "title": "Pakistani Software Engineer Tech Portfolio Audit",
+    "description": "Verify your GitHub repositories, live demo deployments on Vercel/Netlify, clean code structure, and README documentation.",
+    "type": "checklist",
+    "category": "Technology",
+    "url": "#checklist-5",
+    "icon": "✅",
+    "color": "#ff6b35",
+    "userTypes": [
+      "student",
+      "graduate",
+      "professional"
+    ],
+    "tags": [
+      "github",
+      "portfolio",
+      "swe",
+      "checklist"
+    ],
+    "featured": false,
+    "cover": "assets/images/resources/css_guide.svg"
+  },
+  {
+    "id": 16,
+    "title": "Masterclass: Launching Your AI Career in Pakistan & Global Remote Teams",
+    "description": "Recorded deep dive with senior Pakistani AI researchers on building machine learning projects from scratch.",
+    "type": "webinar",
+    "category": "Technology",
+    "url": "#webinar-1",
+    "icon": "🖥️",
+    "color": "#00d4ff",
+    "userTypes": [
+      "student",
+      "graduate",
+      "professional"
+    ],
+    "tags": [
+      "webinar",
+      "ai",
+      "masterclass",
+      "tech"
+    ],
+    "featured": false,
+    "cover": "assets/images/resources/handbook_cover.svg"
+  },
+  {
+    "id": 17,
+    "title": "Cracking Top Business School Admissions (LUMS, IBA & Global MBAs)",
+    "description": "Expert panel discussion with LUMS/IBA alumni on GMAT/NTS prep, admissions essays, and case study interview rounds.",
+    "type": "webinar",
+    "category": "Business",
+    "url": "#webinar-2",
+    "icon": "🖥️",
+    "color": "#ff6b35",
+    "userTypes": [
+      "graduate",
+      "professional"
+    ],
+    "tags": [
+      "lums",
+      "iba",
+      "mba",
+      "webinar"
+    ],
+    "featured": false,
+    "cover": "assets/images/resources/study_abroad_cover.svg"
+  },
+  {
+    "id": 18,
+    "title": "How to Win Global Fully-Funded Master's Scholarships from Pakistan",
+    "description": "Fulbright, DAAD, and Chevening scholars share insider tips on drafting winning Statement of Purpose essays.",
+    "type": "webinar",
+    "category": "Higher Education",
+    "url": "#webinar-3",
+    "icon": "🖥️",
+    "color": "#7b2dff",
+    "userTypes": [
+      "student",
+      "graduate"
+    ],
+    "tags": [
+      "scholarships",
+      "fulbright",
+      "chevening",
+      "webinar"
+    ],
+    "featured": false,
+    "cover": "assets/images/resources/coding_interview.svg"
+  },
+  {
+    "id": 19,
+    "title": "Transitioning into High-Growth FinTech Product Management in Pakistan",
+    "description": "Senior PMs at top Pakistani digital payment wallets break down product execution, metric definition, and case studies.",
+    "type": "webinar",
+    "category": "Product Leadership",
+    "url": "#webinar-4",
+    "icon": "🖥️",
+    "color": "#00ff88",
+    "userTypes": [
+      "graduate",
+      "professional"
+    ],
+    "tags": [
+      "fintech",
+      "product",
+      "pm",
+      "webinar"
+    ],
+    "featured": false,
+    "cover": "assets/images/resources/financial_modeling.svg"
+  },
+  {
+    "id": 20,
+    "title": "Managing High-Stakes Exam Pressure (MDCAT, ECAT, CSS, Board Exams)",
+    "description": "Psychologists and top rankers discuss cognitive focus, sleep science, and overcoming exam anxiety.",
+    "type": "webinar",
+    "category": "Wellness",
+    "url": "#webinar-5",
+    "icon": "🖥️",
+    "color": "#a855f7",
+    "userTypes": [
+      "student",
+      "graduate",
+      "professional"
+    ],
+    "tags": [
+      "mdcat",
+      "ecat",
+      "css",
+      "wellness",
+      "webinar"
+    ],
+    "featured": false,
+    "cover": "assets/images/resources/css_guide.svg"
+  }
+]

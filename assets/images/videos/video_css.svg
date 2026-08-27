@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="100%" height="100%">
+  <defs>
+    <linearGradient id="vbg_video_css" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f59e0b;stop-opacity:0.4" />
+      <stop offset="50%" style="stop-color:#0b1120;stop-opacity:0.95" />
+      <stop offset="100%" style="stop-color:#ff2d78;stop-opacity:0.35" />
+    </linearGradient>
+    <linearGradient id="vbtn_video_css" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f59e0b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff2d78;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="vglow_video_css" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#f59e0b;stop-opacity:0.5" />
+      <stop offset="100%" style="stop-color:#f59e0b;stop-opacity:0" />
+    </radialGradient>
+    <filter id="vshadow_video_css">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#f59e0b" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+  
+  <rect width="600" height="340" fill="url(#vbg_video_css)"/>
+  <rect width="600" height="340" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>
+  
+  <!-- Circuit Pattern -->
+  <circle cx="300" cy="170" r="110" fill="url(#vglow_video_css)"/>
+  <circle cx="300" cy="170" r="90" fill="none" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.4"/>
+  <circle cx="300" cy="170" r="125" fill="none" stroke="#ff2d78" stroke-width="1" stroke-dasharray="4 8" opacity="0.3"/>
+
+  <!-- HD Tag -->
+  <rect x="24" y="24" width="70" height="26" rx="6" fill="#e11d48" />
+  <text x="59" y="42" font-family="'Orbitron', sans-serif" font-size="11" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="1">HD 1080p</text>
+
+  <!-- Duration Badge -->
+  <rect x="500" y="24" width="76" height="26" rx="6" fill="rgba(0,0,0,0.7)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+  <text x="538" y="42" font-family="'Poppins', sans-serif" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">⏱ 25:30</text>
+
+  <!-- Center Play Button -->
+  <g filter="url(#vshadow_video_css)" style="cursor:pointer">
+    <circle cx="300" cy="160" r="42" fill="#0d1527" stroke="url(#vbtn_video_css)" stroke-width="3"/>
+    <polygon points="292,142 318,160 292,178" fill="#f59e0b"/>
+  </g>
+
+  <!-- Bottom Info Panel -->
+  <rect x="0" y="240" width="600" height="100" fill="rgba(10, 14, 26, 0.88)" />
+  <line x1="0" y1="240" x2="600" y2="240" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  
+  <text x="24" y="270" font-family="'Orbitron', sans-serif" font-size="15" font-weight="700" fill="#ffffff">FPSC CSS Examination: Complete Strateg</text>
+  <text x="24" y="295" font-family="'Poppins', sans-serif" font-size="12" fill="#f59e0b">🏛️ Civil Services • 👤 Maryam Nawazish (PAS Officer)</text>
+  <text x="24" y="318" font-family="'Poppins', sans-serif" font-size="11" font-weight="600" fill="#00ff88">▶ Instant Zero-Buffer Masterclass (Pakistan Edition)</text>
+</svg>

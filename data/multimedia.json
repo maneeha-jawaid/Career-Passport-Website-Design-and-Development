@@ -1,0 +1,366 @@
+{
+  "videos": [
+    {
+      "id": 1,
+      "title": "FSc vs ICS Blueprint: Choosing Your Intermediate Stream (4K)",
+      "description": "Comprehensive comparative breakdown of subjects, difficulty, ECAT/MDCAT eligibility, and future salary potential in Pakistan.",
+      "cover": "assets/images/videos/video_fsc_ics.svg",
+      "category": "career-roadmaps",
+      "userTypes": [
+        "student"
+      ],
+      "duration": "14:25",
+      "resolution": "4K Ultra HD",
+      "instructor": "Prof. Zainab Siddiqui (NUST Faculty Advisor)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=kqtD5dpn9C8",
+      "embedUrl": "https://www.youtube.com/embed/kqtD5dpn9C8?vq=hd2160",
+      "transcript": "Welcome to the FSc vs ICS Blueprint. In this masterclass, we explore the core differences between FSc Pre-Engineering, Pre-Medical, and ICS streams. We evaluate subject selection, university entry exam prerequisites for NUST NET, FAST, and MDCAT, as well as 10-year career earning potential across Pakistan.",
+      "keyPoints": [
+        "FSc Pre-Engineering prerequisites",
+        "ICS Mathematics vs Statistics",
+        "Emerging AI university degree entries",
+        "MDCAT vs ECAT eligibility rules"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Acing Software Engineering & Remote Interviews in Pakistan (4K)",
+      "description": "How to clear data structures & algorithms (DSA), live whiteboard coding, and behavioral STAR rounds for top software exporters and global clients.",
+      "cover": "assets/images/videos/video_tech_interview.svg",
+      "category": "tech-coding",
+      "userTypes": [
+        "graduate",
+        "professional"
+      ],
+      "duration": "18:40",
+      "resolution": "4K Ultra HD",
+      "instructor": "Arsalan Tariq (Lead Architect, Systems Ltd)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=1uFJ5LzLffA",
+      "embedUrl": "https://www.youtube.com/embed/1uFJ5LzLffA?vq=hd2160",
+      "transcript": "In this masterclass, senior tech lead Arsalan Tariq walks through the complete technical interview pipeline for Pakistani software houses (Systems Ltd, 10Pearls, Arbisoft) and remote US/EU clients. Learn how to tackle LeetCode Medium algorithms, system design fundamentals, and salary negotiation strategies.",
+      "keyPoints": [
+        "LeetCode Medium patterns",
+        "System design basics for juniors",
+        "Live problem solving communication",
+        "Negotiating PKR and USD salaries"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Winning Fulbright & Global Master's Scholarships from Pakistan (4K)",
+      "description": "Step-by-step masterclass on drafting impactful Statements of Purpose (SOP), securing professor recommendations, and cracking GRE/IELTS.",
+      "cover": "assets/images/videos/video_scholarships.svg",
+      "category": "global-scholarships",
+      "userTypes": [
+        "graduate",
+        "professional"
+      ],
+      "duration": "22:15",
+      "resolution": "4K Ultra HD",
+      "instructor": "Dr. Usman Qazi (Fulbright Scholar & USEFP Alum)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=7X8II6J-6mU",
+      "embedUrl": "https://www.youtube.com/embed/7X8II6J-6mU?vq=hd2160",
+      "transcript": "Dr. Usman Qazi shares the exact step-by-step framework that earned him a fully funded Fulbright Scholarship to the United States. Key topics include writing compelling Personal Statements and Study Objectives, choosing recommendation letter writers, and preparing for the USEFP interview panel.",
+      "keyPoints": [
+        "Fulbright timeline & eligibility",
+        "Drafting your Study Objective",
+        "Letters of Recommendation strategy",
+        "USEFP interview preparation"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "FPSC CSS Examination: Complete Strategy from PAS Toppers (4K)",
+      "description": "Subject selection matrix, essay writing blueprints, and current affairs analysis for civil service aspirants across Pakistan.",
+      "cover": "assets/images/videos/video_css.svg",
+      "category": "civil-services",
+      "userTypes": [
+        "graduate",
+        "professional"
+      ],
+      "duration": "25:30",
+      "resolution": "4K Ultra HD",
+      "instructor": "Maryam Nawazish (PAS Officer, 51st CTP)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=48_0v_J6s_M",
+      "embedUrl": "https://www.youtube.com/embed/48_0v_J6s_M?vq=hd2160",
+      "transcript": "Pakistan Administrative Service officer Maryam Nawazish delivers a comprehensive roadmap for cracking the FPSC Central Superior Services (CSS) competitive exam. She breaks down optional subject combinations, English Essay scoring secrets, and effective daily newspaper note-making.",
+      "keyPoints": [
+        "Essay & Precis scoring secrets",
+        "Optional subjects selection guide",
+        "Daily newspaper note-taking system",
+        "Interview board psychology"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "MDCAT & Medical Admissions Masterclass in Pakistan (4K)",
+      "description": "Biology, Chemistry, and Physics high-yield topics, aggregate calculation, and alternative pathways including BDS, Pharm-D, and DPT.",
+      "cover": "assets/images/videos/video_mdcat.svg",
+      "category": "healthcare",
+      "userTypes": [
+        "student"
+      ],
+      "duration": "16:50",
+      "resolution": "4K Ultra HD",
+      "instructor": "Dr. Hamza Siddiqui (King Edward Medical University / AKUH)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Y85M5_1d9eU",
+      "embedUrl": "https://www.youtube.com/embed/Y85M5_1d9eU?vq=hd2160",
+      "transcript": "Dr. Hamza Siddiqui provides a strategic preparation guide for the PMDC MDCAT medical entrance exam. Learn high-yield chapter distributions for Biology and Chemistry, time management tricks during the test, aggregate calculation formulas, and high-growth alternative healthcare streams like BDS, Pharm-D, and DPT.",
+      "keyPoints": [
+        "MDCAT syllabus high-yield chapters",
+        "Time management & mock tests",
+        "Medical aggregate calculation formula",
+        "Alternative allied health careers"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Building a $5k/mo Remote Software & Freelance Career from Pakistan (4K)",
+      "description": "How Pakistani software engineers and designers can acquire direct US/UK clients, build Upwork top-rated profiles, and invoice compliantly.",
+      "cover": "assets/images/videos/video_remote_freelancing.svg",
+      "category": "remote-work",
+      "userTypes": [
+        "graduate",
+        "professional"
+      ],
+      "duration": "20:10",
+      "resolution": "4K Ultra HD",
+      "instructor": "Bilal Tariq (Remote Tech Lead & Ex-Top Rated Plus)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=V1Pl8CzMngs",
+      "embedUrl": "https://www.youtube.com/embed/V1Pl8CzMngs?vq=hd2160",
+      "transcript": "Top-rated freelancer and remote engineering lead Bilal Tariq reveals how to build a sustainable USD income stream from Pakistan. Learn direct client outreach on LinkedIn, Upwork proposal writing, asynchronous remote communication, and State Bank of Pakistan freelance tax regulations.",
+      "keyPoints": [
+        "Positioning niche expertise",
+        "Crafting winning client proposals",
+        "Remote communication & async work",
+        "SBP freelance tax & banking compliance"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "AI & Machine Learning Career Roadmap in 2026 (4K)",
+      "description": "From Python and linear algebra to fine-tuning Large Language Models (LLMs) and deploying production AI microservices.",
+      "cover": "assets/images/videos/video_ai_career.svg",
+      "category": "tech-coding",
+      "userTypes": [
+        "student",
+        "graduate",
+        "professional"
+      ],
+      "duration": "19:45",
+      "resolution": "4K Ultra HD",
+      "instructor": "Zara Bilal (DeepMind AI Research Engineer)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=airoadmap2025",
+      "embedUrl": "https://www.youtube.com/embed/airoadmap2025?vq=hd2160",
+      "transcript": "DeepMind AI research engineer Zara Bilal presents the ultimate roadmap for mastering Artificial Intelligence and Machine Learning. The session covers mathematical foundations (linear algebra and calculus), PyTorch framework mastery, fine-tuning open-source LLMs, and publishing portfolio models on Hugging Face.",
+      "keyPoints": [
+        "Mathematics foundation for ML",
+        "PyTorch vs TensorFlow in industry",
+        "Building an end-to-end portfolio project",
+        "Publishing open-source Hugging Face models"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "ICAP CA & ACCA in Pakistan: Step-by-Step Path (4K)",
+      "description": "Clear roadmap through AFC, CAF, CFAP, and MSA exams, articleship training at Big 4 firms, and international mobility.",
+      "cover": "assets/images/videos/video_chartered_accountant.svg",
+      "category": "career-roadmaps",
+      "userTypes": [
+        "student",
+        "graduate"
+      ],
+      "duration": "15:30",
+      "resolution": "4K Ultra HD",
+      "instructor": "Ayesha Malik (Chartered Accountant & Finance Director)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=J---aiyznGQ",
+      "embedUrl": "https://www.youtube.com/embed/J---aiyznGQ?vq=hd2160",
+      "transcript": "Chartered Accountant Ayesha Malik demystifies the financial qualification journey in Pakistan. Compare ICAP CA vs ACCA, understand exam module progressions (AFC to CFAP), learn how to secure 3.5-year articleship training at Big 4 accounting firms, and explore global career mobility.",
+      "keyPoints": [
+        "ICAP vs ACCA comparison",
+        "CAF exam preparation techniques",
+        "Big 4 articleship recruitment",
+        "Corporate finance career trajectory"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Launching a Tech Startup from Pakistan: Idea to Series A (4K)",
+      "description": "Finding product-market fit, raising angel & venture capital, and scaling Pakistani startups across MENAP markets.",
+      "cover": "assets/images/videos/video_startup.svg",
+      "category": "career-roadmaps",
+      "userTypes": [
+        "graduate",
+        "professional"
+      ],
+      "duration": "21:00",
+      "resolution": "4K Ultra HD",
+      "instructor": "Kamran Abbasi (Founder, PakAgriTech Ventures)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=zD4czT7P2sU",
+      "embedUrl": "https://www.youtube.com/embed/zD4czT7P2sU?vq=hd2160",
+      "transcript": "Tech founder Kamran Abbasi shares insights on building scalable startups in Pakistan. Topics include validating local consumer pain points, launching a lean Minimum Viable Product (MVP), pitching to local and regional VC funds, and managing unit economics.",
+      "keyPoints": [
+        "Validating consumer pain points",
+        "Building a Minimum Viable Product (MVP)",
+        "Pitch deck essentials for local VCs",
+        "Unit economics and growth metrics"
+      ]
+    },
+    {
+      "id": 10,
+      "title": "UI/UX & Product Design Portfolio Masterclass (4K)",
+      "description": "How to design intuitive digital experiences in Figma, document user research case studies, and get hired internationally.",
+      "cover": "assets/images/videos/video_graphic_design.svg",
+      "category": "tech-coding",
+      "userTypes": [
+        "student",
+        "graduate",
+        "professional"
+      ],
+      "duration": "17:20",
+      "resolution": "4K Ultra HD",
+      "instructor": "Saad Haroon (Staff Product Designer)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=c9Wg6Cb_YlU",
+      "embedUrl": "https://www.youtube.com/embed/c9Wg6Cb_YlU?vq=hd2160",
+      "transcript": "Staff Product Designer Saad Haroon guides aspiring UI/UX designers on crafting world-class digital product design portfolios. Learn Figma auto-layout best practices, conducting user research in Pakistan, writing compelling case studies, and preparing for design sprint exercises.",
+      "keyPoints": [
+        "User journey mapping & wireframing",
+        "Figma auto-layout & design systems",
+        "Structuring a case study for hiring managers",
+        "Usability testing methodologies"
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Tuition-Free Master's in Germany for Pakistani Students (4K)",
+      "description": "How to apply to top public German universities, prepare blocked account finances, and secure the German student visa.",
+      "cover": "assets/images/videos/video_study_germany.svg",
+      "category": "global-scholarships",
+      "userTypes": [
+        "graduate"
+      ],
+      "duration": "24:05",
+      "resolution": "4K Ultra HD",
+      "instructor": "Danish Ali (TU Munich Graduate & Tech Lead)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "embedUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ?vq=hd2160",
+      "transcript": "TU Munich graduate Danish Ali outlines the complete process of studying tuition-free at public German universities for Pakistani students. Covers Uni-Assist applications, English-taught STEM courses, opening a German blocked bank account, and navigating the 18-month post-study work visa.",
+      "keyPoints": [
+        "Uni-Assist application procedure",
+        "English-taught STEM programs in Germany",
+        "Blocked account financial planning",
+        "Post-study 18-month job search visa"
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Writing ATS-Cracking Resumes for High-Income Tech Roles (4K)",
+      "description": "Single-page formatting, strong impact action verbs, quantification metrics, and avoiding common screening traps.",
+      "cover": "assets/images/videos/video_resume_ats.svg",
+      "category": "career-roadmaps",
+      "userTypes": [
+        "student",
+        "graduate",
+        "professional"
+      ],
+      "duration": "13:50",
+      "resolution": "4K Ultra HD",
+      "instructor": "Areeba Khan (Senior Tech Recruiter & Talent Coach)",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Tt08KmFfIY8",
+      "embedUrl": "https://www.youtube.com/embed/Tt08KmFfIY8?vq=hd2160",
+      "transcript": "Senior Tech Recruiter Areeba Khan shares proven resume writing principles designed to pass Applicant Tracking Systems (ATS) used by top tech companies. Learn 1-page formatting rules, applying the Action Verb + Metric + Result formula, and keyword optimization.",
+      "keyPoints": [
+        "1-Page layout rules for ATS parsers",
+        "Action verb + Metric + Result formula",
+        "Tailoring keywords to job descriptions",
+        "GitHub and portfolio link placement"
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "id": 1,
+      "title": "Pakistan Tech Leaders Podcast",
+      "description": "Weekly deep dives with CTOs, founders, and engineers scaling software exports from Karachi, Lahore, and Islamabad.",
+      "url": "https://www.youtube.com/results?search_query=Pakistan+Tech+Leaders+Podcast",
+      "category": "Tech & Startups",
+      "userTypes": [
+        "graduate",
+        "professional"
+      ],
+      "platform": "Spotify / Apple Podcasts / YouTube",
+      "episodes": 48,
+      "icon": "🎙️"
+    },
+    {
+      "id": 2,
+      "title": "MDCAT & Doctors of Tomorrow",
+      "description": "Real discussions on medical school life, FCPS preparation, and career avenues in Pakistan and abroad.",
+      "url": "https://www.youtube.com/results?search_query=MDCAT+Doctors+of+Tomorrow+Pakistan",
+      "category": "Healthcare",
+      "userTypes": [
+        "student",
+        "graduate"
+      ],
+      "platform": "Spotify / YouTube",
+      "episodes": 36,
+      "icon": "🩺"
+    },
+    {
+      "id": 3,
+      "title": "The Global Pakistani Scholar",
+      "description": "Interviews with Fulbright, Chevening, and DAAD scholarship winners sharing application advice and essays.",
+      "url": "https://www.youtube.com/results?search_query=Fulbright+Chevening+Scholarship+Pakistan",
+      "category": "Study Abroad",
+      "userTypes": [
+        "graduate",
+        "professional"
+      ],
+      "platform": "Apple Podcasts / YouTube",
+      "episodes": 42,
+      "icon": "✈️"
+    },
+    {
+      "id": 4,
+      "title": "CSS Aspirants Daily Briefing",
+      "description": "Daily Pakistani current affairs analysis, foreign policy debates, and FPSC preparation strategies.",
+      "url": "https://www.youtube.com/results?search_query=CSS+FPSC+Pakistan+Preparation+Guidance",
+      "category": "Civil Services",
+      "userTypes": [
+        "graduate",
+        "professional"
+      ],
+      "platform": "Google Podcasts / YouTube",
+      "episodes": 120,
+      "icon": "🏛️"
+    },
+    {
+      "id": 5,
+      "title": "Remote Income Blueprint",
+      "description": "Tactics for Pakistani professionals earning in USD through remote full-time employment and global contracting.",
+      "url": "https://www.youtube.com/results?search_query=Remote+Freelance+USD+Income+Pakistan",
+      "category": "Freelance & Remote",
+      "userTypes": [
+        "graduate",
+        "professional"
+      ],
+      "platform": "Spotify / YouTube",
+      "episodes": 29,
+      "icon": "💰"
+    },
+    {
+      "id": 6,
+      "title": "Creative Futures Pakistan",
+      "description": "Designers, filmmakers, and 3D game artists discuss the booming creative economy and animation studios.",
+      "url": "https://www.youtube.com/results?search_query=Creative+Futures+Pakistan+UI+UX+Design",
+      "category": "Arts & Creative",
+      "userTypes": [
+        "student",
+        "graduate"
+      ],
+      "platform": "Spotify / YouTube",
+      "episodes": 34,
+      "icon": "🎨"
+    }
+  ]
+}

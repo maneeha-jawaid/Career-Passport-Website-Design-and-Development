@@ -1,0 +1,305 @@
+[
+  {
+    "id": 1,
+    "name": "Zara Bilal",
+    "age": 27,
+    "title": "Lead AI Research Engineer at Google DeepMind",
+    "domain": "Technology",
+    "photo": "assets/images/stories/zara_bilal.svg",
+    "initials": "ZB",
+    "avatarColor": "#00d4ff",
+    "icon": "💻",
+    "journey": "Studying in Rawalpindi, Zara started programming during FSc. She graduated at the top of her class from FAST-NUCES Islamabad, built open-source machine learning models, and now designs next-gen generative AI neural models.",
+    "quote": "Consistent problem-solving and daily GitHub code commits can take any passionate Pakistani student to the pinnacle of global tech.",
+    "from": "Started as: FSc Pre-Engineering Student",
+    "tags": [
+      "technology",
+      "ai",
+      "fast-nuces"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Dr. Hamza Siddiqui",
+    "age": 31,
+    "title": "Consultant Pediatric Cardiac Surgeon at Aga Khan University Hospital",
+    "domain": "Healthcare",
+    "photo": "assets/images/stories/hamza_siddiqui.svg",
+    "initials": "HS",
+    "avatarColor": "#00ff88",
+    "icon": "🩺",
+    "journey": "After securing top ranking in MDCAT, Hamza completed his MBBS with distinctions from King Edward Medical University. Following his FCPS training at AKUH, he has performed over 350 life-saving heart surgeries for underprivileged infants.",
+    "quote": "Medicine is a sacred calling. The long nights of study during your MBBS journey forge the steady hands that save human lives.",
+    "from": "Started as: MDCAT Aspirant (Lahore)",
+    "tags": [
+      "healthcare",
+      "doctor",
+      "kemu",
+      "akuh"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Ayesha Malik",
+    "age": 29,
+    "title": "Founder & CEO of AgriTech GreenPak ($25M Valuation)",
+    "domain": "Business",
+    "photo": "assets/images/stories/ayesha_malik.svg",
+    "initials": "AM",
+    "avatarColor": "#ff6b35",
+    "icon": "🌱",
+    "journey": "While studying at LUMS, Ayesha identified critical water wastage in Punjab's agriculture. She built smart IoT soil sensors and AI irrigation alerts, securing international venture capital and empowering 15,000 Pakistani farmers.",
+    "quote": "Look for real inefficiencies in our local industries. When you solve a genuine national problem sustainably, investors and scale follow.",
+    "from": "Started as: BBA Student (LUMS)",
+    "tags": [
+      "business",
+      "startup",
+      "agritech",
+      "lums"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Bilal Tariq",
+    "age": 28,
+    "title": "Senior 3D Character Artist on AAA Game Titles",
+    "domain": "Arts & Design",
+    "photo": "assets/images/stories/bilal_tariq.svg",
+    "initials": "BT",
+    "avatarColor": "#ff2d78",
+    "icon": "🎨",
+    "journey": "Graduating from National College of Arts (NCA) Lahore, Bilal honed his digital sculpting on Blender and ZBrush. His photorealistic character models earned him contracts on major international PlayStation and Xbox console games.",
+    "quote": "Creative art when merged with 3D technology knows no geographic boundaries. Let your portfolio speak with undeniable excellence.",
+    "from": "Started as: Fine Arts Student (NCA)",
+    "tags": [
+      "arts",
+      "3d",
+      "gaming",
+      "nca"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Maryam Nawazish, PAS",
+    "age": 30,
+    "title": "Assistant Commissioner & Public Policy Reformer",
+    "domain": "Law & Governance",
+    "photo": "assets/images/stories/maryam_nawazish.svg",
+    "initials": "MN",
+    "avatarColor": "#f59e0b",
+    "icon": "🏛️",
+    "journey": "After working as a software engineer, Maryam dedicated herself to public service. Clearing the CSS Examination with top position in Pakistan, she pioneered digitised land revenue records and solar health units across rural districts.",
+    "quote": "Civil service gives you the unparalleled privilege to positively impact thousands of citizens daily. Purpose is the greatest fuel.",
+    "from": "Started as: Career Changer (Engineer to CSS PAS)",
+    "tags": [
+      "css",
+      "pas",
+      "governance",
+      "policy"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Dr. Daniyal Qureshi",
+    "age": 33,
+    "title": "Lead Space Propulsion Scientist at SUPARCO",
+    "domain": "Engineering",
+    "photo": "assets/images/stories/daniyal_qureshi.svg",
+    "initials": "DQ",
+    "avatarColor": "#7b2dff",
+    "icon": "🚀",
+    "journey": "Fascinated by rocketry in Karachi, Daniyal graduated with honors from IST Islamabad and completed his doctorate. He played a key role in the telemetry design of Pakistan's PakSAT lunar probe instrumentation.",
+    "quote": "Master the fundamental laws of physics and mathematics with passion; there is no limit to how far your imagination can fly.",
+    "from": "Started as: Space Science Student (IST)",
+    "tags": [
+      "engineering",
+      "aerospace",
+      "suparco",
+      "ist"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Sana Farooq",
+    "age": 26,
+    "title": "Head of Product Design at Leading Digital Wallet",
+    "domain": "Technology",
+    "photo": "assets/images/stories/sana_farooq.svg",
+    "initials": "SF",
+    "avatarColor": "#00d4ff",
+    "icon": "📱",
+    "journey": "Transitioning from graphic design at IVS Karachi, Sana mastered UX wireframing and user research. Within four years, she spearheaded the interface redesign of digital payments used by over 12 million Pakistani smartphone users.",
+    "quote": "You don't need a traditional coding degree to shape the digital economy. Empathy and visual clarity are the superpowers of product design.",
+    "from": "Started as: Design Student (IVS)",
+    "tags": [
+      "technology",
+      "design",
+      "ui",
+      "ux",
+      "fintech"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Usman Jahangir",
+    "age": 29,
+    "title": "Vice President - Investment Banking & Capital Markets",
+    "domain": "Business",
+    "photo": "assets/images/stories/usman_jahangir.svg",
+    "initials": "UJ",
+    "avatarColor": "#ff6b35",
+    "icon": "📊",
+    "journey": "Usman completed his CA from ICAP and graduated from IBA Karachi. He has structured major infrastructure Sukuk bonds and energy M&A transactions worth over PKR 95 Billion on the Pakistan Stock Exchange.",
+    "quote": "Finance is the vital circulatory system of national growth. When you understand capital allocation, you understand global strategy.",
+    "from": "Started as: CA Student (ICAP)",
+    "tags": [
+      "business",
+      "finance",
+      "icap",
+      "iba",
+      "psx"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Dr. Mahnoor Abbasi",
+    "age": 32,
+    "title": "Marine Biologist & Mangrove Conservation Lead at WWF",
+    "domain": "Science & Research",
+    "photo": "assets/images/stories/mahnoor_abbasi.svg",
+    "initials": "MA",
+    "avatarColor": "#a855f7",
+    "icon": "🌊",
+    "journey": "Growing up near Clifton beach in Karachi, Mahnoor completed her M.Phil in Marine Biology from University of Karachi. She has led coastal mangrove restoration across 8,000 hectares of the Indus delta.",
+    "quote": "Our coastal mangroves protect our cities from cyclones and nurture marine life. Science is our duty to protect Pakistan's biodiversity.",
+    "from": "Started as: Biology Student (Karachi University)",
+    "tags": [
+      "science",
+      "marine",
+      "wwf",
+      "mangroves"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Saad Mansoor",
+    "age": 28,
+    "title": "Lead Cybersecurity Incident Commander (Global Fintech)",
+    "domain": "Technology",
+    "photo": "assets/images/stories/saad_mansoor.svg",
+    "initials": "SM",
+    "avatarColor": "#00d4ff",
+    "icon": "🛡️",
+    "journey": "Saad participated in ethical bug bounty programs while studying at NUST. Today he leads international red-team attack simulations protecting digital banking assets from global cyber threats.",
+    "quote": "Curiosity and hands-on lab practice in cybersecurity are what transform everyday students into world-class digital defenders.",
+    "from": "Started as: BS Cyber Security Student (NUST)",
+    "tags": [
+      "technology",
+      "security",
+      "nust",
+      "cyber"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Zainab Shah",
+    "age": 27,
+    "title": "Independent Film Director & International Award Winner",
+    "domain": "Arts & Design",
+    "photo": "assets/images/stories/zainab_shah.svg",
+    "initials": "ZS",
+    "avatarColor": "#ff2d78",
+    "icon": "🎬",
+    "journey": "Armed with an indie cinema camera and a grant during her studies at BNU Lahore, Zainab directed a moving documentary on northern Pakistani artisans that premiered at the Toronto Film Festival.",
+    "quote": "Authentic storytelling comes from listening to the soul of our people. Have the courage to tell stories that matter.",
+    "from": "Started as: Film & TV Student (BNU)",
+    "tags": [
+      "arts",
+      "film",
+      "cinema",
+      "director",
+      "bnu"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Advocate Taimur Khan",
+    "age": 30,
+    "title": "Partner - Cyber Law & Tech Dispute Resolution",
+    "domain": "Law & Governance",
+    "photo": "assets/images/stories/taimur_khan.svg",
+    "initials": "TK",
+    "avatarColor": "#f59e0b",
+    "icon": "⚖️",
+    "journey": "Graduating from Lahore University of Management Sciences (LUMS Law), Taimur recognized that digital fintech and cyber crimes would transform Pakistani legal practice. He has advised the High Court on digital banking security.",
+    "quote": "Law must keep pace with rapid technological progress to protect fundamental citizen rights in our digital era.",
+    "from": "Started as: BA LL.B Student (LUMS)",
+    "tags": [
+      "law",
+      "cyberlaw",
+      "lums",
+      "legal"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Prof. Dr. Nargis Parveen",
+    "age": 35,
+    "title": "Associate Professor of Quantum Information Science at QAU",
+    "domain": "Education",
+    "photo": "assets/images/stories/nargis_parveen.svg",
+    "initials": "NP",
+    "avatarColor": "#06b6d4",
+    "icon": "⚛️",
+    "journey": "Nargis won national physics olympiads in Peshawar. After completing her Ph.D. under a split HEC scholarship, she established Pakistan's leading quantum photonics research group at Quaid-i-Azam University.",
+    "quote": "Inspiring young minds to question the foundations of nature creates knowledge that illuminates the nation for generations.",
+    "from": "Started as: FSc Pre-Engineering Student",
+    "tags": [
+      "education",
+      "professor",
+      "quantum",
+      "qau",
+      "hec"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Farhan Baig",
+    "age": 29,
+    "title": "Chief Robotics Architect (Smart Textile Logistics)",
+    "domain": "Engineering",
+    "photo": "assets/images/stories/farhan_baig.svg",
+    "initials": "FB",
+    "avatarColor": "#7b2dff",
+    "icon": "🤖",
+    "journey": "Farhan built automated guided vehicles (AGVs) in his final year project at GIKI. Today his autonomous warehouse robots manage material transport in Pakistan's top textile export mills in Faisalabad and Karachi.",
+    "quote": "Engineering thrives at the intersection of mechanical design and intelligent software. Build prototypes early and often.",
+    "from": "Started as: Mechatronics Student (GIKI)",
+    "tags": [
+      "engineering",
+      "robotics",
+      "giki",
+      "automation"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Rameen Zaidi",
+    "age": 26,
+    "title": "Clinical Mental Health Counselor & Wellness Podcaster",
+    "domain": "Healthcare",
+    "photo": "assets/images/stories/rameen_zaidi.svg",
+    "initials": "RZ",
+    "avatarColor": "#00ff88",
+    "icon": "🧠",
+    "journey": "After noticing exam anxiety among her university peers, Rameen completed her MS in Clinical Psychology. She established a digital tele-counseling platform and hosts a top youth mental wellness podcast in Pakistan.",
+    "quote": "Seeking mental support is a sign of profound strength. Healthy minds are the foundation of all career success.",
+    "from": "Started as: Psychology Student (Bahria)",
+    "tags": [
+      "healthcare",
+      "psychology",
+      "mental-health",
+      "counseling"
+    ]
+  }
+]

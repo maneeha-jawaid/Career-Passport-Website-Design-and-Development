@@ -1,0 +1,1557 @@
+{
+  "interests": [
+    {
+      "id": "technology",
+      "name": "Technology & Computing",
+      "icon": "💻",
+      "color": "#00d4ff",
+      "description": "For curious problem-solvers who love building software, solving algorithms, and harnessing artificial intelligence.",
+      "questions": [
+        {
+          "id": 1,
+          "question": "What kind of technological challenge excites you the most?",
+          "options": [
+            {
+              "text": "Writing code to build high-traffic web and mobile apps that millions love",
+              "streams": [
+                "Software Engineering",
+                "Mobile Development"
+              ]
+            },
+            {
+              "text": "Training AI neural networks to recognize patterns, images, or natural speech",
+              "streams": [
+                "Artificial Intelligence & ML",
+                "Data Science"
+              ]
+            },
+            {
+              "text": "Securing sensitive enterprise databases and hunting cyber vulnerabilities",
+              "streams": [
+                "Cybersecurity & Defense",
+                "Cloud Architecture"
+              ]
+            },
+            {
+              "text": "Crafting beautiful, intuitive digital interfaces and user wireframes",
+              "streams": [
+                "UI/UX Product Design",
+                "Software Engineering"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "question": "When approaching a new project, what is your preferred working style?",
+          "options": [
+            {
+              "text": "Breaking down logical architectures into modular, clean code functions",
+              "streams": [
+                "Software Engineering",
+                "Cloud Architecture"
+              ]
+            },
+            {
+              "text": "Analyzing data tables and statistics to find hidden correlations",
+              "streams": [
+                "Data Science",
+                "Artificial Intelligence & ML"
+              ]
+            },
+            {
+              "text": "Stress-testing edge cases and verifying system defenses under attack",
+              "streams": [
+                "Cybersecurity & Defense"
+              ]
+            },
+            {
+              "text": "Interviewing users to design seamless, delightful visual prototypes",
+              "streams": [
+                "UI/UX Product Design"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "question": "Which tech tool or environment would you love mastering most?",
+          "options": [
+            {
+              "text": "React, TypeScript, Node.js and scalable cloud APIs",
+              "streams": [
+                "Software Engineering",
+                "Mobile Development"
+              ]
+            },
+            {
+              "text": "PyTorch, Jupyter Notebooks, Hugging Face and GPU clusters",
+              "streams": [
+                "Artificial Intelligence & ML",
+                "Data Science"
+              ]
+            },
+            {
+              "text": "Kali Linux, Wireshark, Metasploit, and intrusion defense systems",
+              "streams": [
+                "Cybersecurity & Defense"
+              ]
+            },
+            {
+              "text": "Figma, Adobe Creative Suite, interactive design libraries",
+              "streams": [
+                "UI/UX Product Design"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "question": "How do you prefer to see the impact of your work?",
+          "options": [
+            {
+              "text": "A smooth, bug-free software release used by millions every day",
+              "streams": [
+                "Software Engineering",
+                "Mobile Development"
+              ]
+            },
+            {
+              "text": "An AI model generating automated decisions with 99% accuracy",
+              "streams": [
+                "Artificial Intelligence & ML",
+                "Data Science"
+              ]
+            },
+            {
+              "text": "A fortress-like infrastructure successfully blocking cyber attacks",
+              "streams": [
+                "Cybersecurity & Defense",
+                "Cloud Architecture"
+              ]
+            },
+            {
+              "text": "Users expressing delight about how effortless the interface feels",
+              "streams": [
+                "UI/UX Product Design"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "question": "Which emerging tech trend catches your attention first?",
+          "options": [
+            {
+              "text": "Generative AI models, LLMs, and autonomous agents",
+              "streams": [
+                "Artificial Intelligence & ML"
+              ]
+            },
+            {
+              "text": "Cross-platform mobile frameworks and Progressive Web Apps",
+              "streams": [
+                "Mobile Development",
+                "Software Engineering"
+              ]
+            },
+            {
+              "text": "Zero-trust cybersecurity architecture and quantum encryption",
+              "streams": [
+                "Cybersecurity & Defense",
+                "Cloud Architecture"
+              ]
+            },
+            {
+              "text": "Augmented reality spatial interfaces and micro-interactions",
+              "streams": [
+                "UI/UX Product Design"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "question": "What kind of puzzle do you enjoy solving during your free time?",
+          "options": [
+            {
+              "text": "LeetCode algorithmic brainteasers and logic riddles",
+              "streams": [
+                "Software Engineering"
+              ]
+            },
+            {
+              "text": "Data visualizations, predictive trends, and probability puzzles",
+              "streams": [
+                "Data Science",
+                "Artificial Intelligence & ML"
+              ]
+            },
+            {
+              "text": "Capture The Flag (CTF) challenges and cipher decryption",
+              "streams": [
+                "Cybersecurity & Defense"
+              ]
+            },
+            {
+              "text": "Redesigning clumsy apps or websites to look sleek and modern",
+              "streams": [
+                "UI/UX Product Design"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "question": "Where would you like your tech workspace to be centered?",
+          "options": [
+            {
+              "text": "Fast-paced tech product team building core backend and web modules",
+              "streams": [
+                "Software Engineering",
+                "Cloud Architecture"
+              ]
+            },
+            {
+              "text": "Advanced AI research laboratory training foundational models",
+              "streams": [
+                "Artificial Intelligence & ML",
+                "Data Science"
+              ]
+            },
+            {
+              "text": "Security Operations Center (SOC) safeguarding corporate digital assets",
+              "streams": [
+                "Cybersecurity & Defense"
+              ]
+            },
+            {
+              "text": "Design studio creating creative brand experiences and mobile UX",
+              "streams": [
+                "UI/UX Product Design",
+                "Mobile Development"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "question": "What is your primary career goal in the tech industry?",
+          "options": [
+            {
+              "text": "Become a Principal Software Engineer or Chief Technology Officer (CTO)",
+              "streams": [
+                "Software Engineering",
+                "Cloud Architecture"
+              ]
+            },
+            {
+              "text": "Lead AI innovation as Chief AI Scientist or Head of Data Science",
+              "streams": [
+                "Artificial Intelligence & ML",
+                "Data Science"
+              ]
+            },
+            {
+              "text": "Protect global digital security as Chief Information Security Officer (CISO)",
+              "streams": [
+                "Cybersecurity & Defense"
+              ]
+            },
+            {
+              "text": "Shape consumer experiences as Head of Product Design / VP of UX",
+              "streams": [
+                "UI/UX Product Design"
+              ]
+            }
+          ]
+        }
+      ],
+      "streams": [
+        {
+          "name": "Artificial Intelligence & ML",
+          "description": "High-demand stream focused on deep learning, neural networks, computer vision, and building autonomous intelligent systems.",
+          "careers": [
+            "AI & Machine Learning Engineer",
+            "Data Scientist & Analytics Lead"
+          ]
+        },
+        {
+          "name": "Software Engineering",
+          "description": "Core computer science discipline emphasizing full-stack development, distributed architecture, and software systems design.",
+          "careers": [
+            "Full Stack Software Engineer",
+            "DevOps & Site Reliability Engineer"
+          ]
+        },
+        {
+          "name": "Cybersecurity & Defense",
+          "description": "Specialized pathway dedicated to ethical hacking, threat hunting, cryptography, and network defense architectures.",
+          "careers": [
+            "Cybersecurity & Ethical Hacker",
+            "Cloud Solutions Architect"
+          ]
+        },
+        {
+          "name": "UI/UX Product Design",
+          "description": "Creative tech domain blending psychology, visual aesthetics, wireframing, and user-centered interactive product systems.",
+          "careers": [
+            "UI/UX Product Designer",
+            "Mobile App Developer (Flutter / Native)"
+          ]
+        },
+        {
+          "name": "Cloud Architecture",
+          "description": "Infrastructure discipline centered on hyperscale cloud deployments, container orchestration, and serverless architectures.",
+          "careers": [
+            "Cloud Solutions Architect",
+            "DevOps & Site Reliability Engineer"
+          ]
+        },
+        {
+          "name": "Data Science",
+          "description": "Analytical field transforming big data into strategic business forecasts using predictive modeling and statistics.",
+          "careers": [
+            "Data Scientist & Analytics Lead",
+            "AI & Machine Learning Engineer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "name": "Healthcare & Medicine",
+      "icon": "🏥",
+      "color": "#00ff88",
+      "description": "For empathetic healers, clinical scientists, and healthcare leaders dedicated to saving lives and human wellness.",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Which aspect of medical care calls to you the most?",
+          "options": [
+            {
+              "text": "Direct patient diagnosis, performing surgeries, and emergency interventions",
+              "streams": [
+                "Clinical Medicine & Surgery",
+                "Critical Nursing Care"
+              ]
+            },
+            {
+              "text": "Investigating human psychology, emotions, and counseling therapy",
+              "streams": [
+                "Mental Health & Psychology"
+              ]
+            },
+            {
+              "text": "Discovering life-saving vaccines and genetic therapies in the laboratory",
+              "streams": [
+                "Biomedical & Genomic Research",
+                "Pharmaceutical Science"
+              ]
+            },
+            {
+              "text": "Helping athletes and stroke patients regain physical movement through rehab",
+              "streams": [
+                "Physiotherapy & Sports Rehab"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "question": "How do you respond in high-stakes, stressful situations?",
+          "options": [
+            {
+              "text": "Stay calm, decisive, and take immediate life-saving clinical action",
+              "streams": [
+                "Clinical Medicine & Surgery",
+                "Critical Nursing Care"
+              ]
+            },
+            {
+              "text": "Listen empathetically, provide emotional comfort, and de-escalate anxiety",
+              "streams": [
+                "Mental Health & Psychology"
+              ]
+            },
+            {
+              "text": "Analyze empirical diagnostic data methodically to find the root cause",
+              "streams": [
+                "Biomedical & Genomic Research",
+                "Radiology & Diagnostics"
+              ]
+            },
+            {
+              "text": "Motivate individuals patiently through persistent physical recovery",
+              "streams": [
+                "Physiotherapy & Sports Rehab"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "question": "Which biological subject fascinates you most?",
+          "options": [
+            {
+              "text": "Human anatomy, cardiovascular systems, and internal pathology",
+              "streams": [
+                "Clinical Medicine & Surgery",
+                "Radiology & Diagnostics"
+              ]
+            },
+            {
+              "text": "Neurobiology, cognitive behavior, and brain chemistry",
+              "streams": [
+                "Mental Health & Psychology",
+                "Biomedical & Genomic Research"
+              ]
+            },
+            {
+              "text": "Molecular genetics, CRISPR gene editing, and immunology",
+              "streams": [
+                "Biomedical & Genomic Research",
+                "Pharmaceutical Science"
+              ]
+            },
+            {
+              "text": "Musculoskeletal biomechanics, kinesiology, and sports physiology",
+              "streams": [
+                "Physiotherapy & Sports Rehab"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "question": "What environment would you feel most purposeful working in?",
+          "options": [
+            {
+              "text": "Multi-specialty hospital operating theater or emergency department",
+              "streams": [
+                "Clinical Medicine & Surgery",
+                "Critical Nursing Care"
+              ]
+            },
+            {
+              "text": "Private counseling therapy clinic or mental wellness center",
+              "streams": [
+                "Mental Health & Psychology"
+              ]
+            },
+            {
+              "text": "High-tech biological research laboratory or pharmaceutical R&D center",
+              "streams": [
+                "Biomedical & Genomic Research",
+                "Pharmaceutical Science"
+              ]
+            },
+            {
+              "text": "Sports performance academy or specialized rehabilitation clinic",
+              "streams": [
+                "Physiotherapy & Sports Rehab"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "question": "What is your biggest motivation for choosing healthcare?",
+          "options": [
+            {
+              "text": "Directly curing critical diseases and saving lives during emergencies",
+              "streams": [
+                "Clinical Medicine & Surgery"
+              ]
+            },
+            {
+              "text": "Healing emotional pain, reducing stigma, and nurturing mental health",
+              "streams": [
+                "Mental Health & Psychology"
+              ]
+            },
+            {
+              "text": "Eradicating epidemics through revolutionary medical science discoveries",
+              "streams": [
+                "Biomedical & Genomic Research",
+                "Pharmaceutical Science"
+              ]
+            },
+            {
+              "text": "Restoring someone's independence to walk, run, and live pain-free",
+              "streams": [
+                "Physiotherapy & Sports Rehab",
+                "Critical Nursing Care"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "question": "Which tool would you be most proud to master?",
+          "options": [
+            {
+              "text": "Surgical instruments and precision life-support monitors",
+              "streams": [
+                "Clinical Medicine & Surgery",
+                "Critical Nursing Care"
+              ]
+            },
+            {
+              "text": "Cognitive behavioral therapies, psychological tests, and counseling methods",
+              "streams": [
+                "Mental Health & Psychology"
+              ]
+            },
+            {
+              "text": "Next-gen DNA sequencers, PCR thermocyclers, and electron microscopes",
+              "streams": [
+                "Biomedical & Genomic Research"
+              ]
+            },
+            {
+              "text": "Advanced MRI/CT scanners and 3D medical ultrasound diagnostic systems",
+              "streams": [
+                "Radiology & Diagnostics"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "question": "Which quality best describes your personal strengths?",
+          "options": [
+            {
+              "text": "High resilience, precision under pressure, and clinical stamina",
+              "streams": [
+                "Clinical Medicine & Surgery",
+                "Critical Nursing Care"
+              ]
+            },
+            {
+              "text": "Deep empathy, active listening, and emotional intuition",
+              "streams": [
+                "Mental Health & Psychology"
+              ]
+            },
+            {
+              "text": "Scientific curiosity, patience with research, and analytical rigor",
+              "streams": [
+                "Biomedical & Genomic Research",
+                "Pharmaceutical Science"
+              ]
+            },
+            {
+              "text": "Hands-on problem solving, encouraging spirit, and motor mechanics",
+              "streams": [
+                "Physiotherapy & Sports Rehab"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "question": "How do you view the future of medicine?",
+          "options": [
+            {
+              "text": "AI-assisted robotic surgery with ultra-precise clinical outcomes",
+              "streams": [
+                "Clinical Medicine & Surgery",
+                "Radiology & Diagnostics"
+              ]
+            },
+            {
+              "text": "Accessible, holistic mental health wellness integrated into daily society",
+              "streams": [
+                "Mental Health & Psychology"
+              ]
+            },
+            {
+              "text": "Personalized mRNA medicines and gene therapy cures tailored to DNA",
+              "streams": [
+                "Biomedical & Genomic Research",
+                "Pharmaceutical Science"
+              ]
+            },
+            {
+              "text": "Preventive physical wellness and robotic prosthetics for injury recovery",
+              "streams": [
+                "Physiotherapy & Sports Rehab"
+              ]
+            }
+          ]
+        }
+      ],
+      "streams": [
+        {
+          "name": "Clinical Medicine & Surgery",
+          "description": "Premier medical doctor stream dedicated to patient diagnosis, surgical intervention, and hospital leadership.",
+          "careers": [
+            "Medical Doctor (MBBS / Specialist)",
+            "Radiologist & Diagnostic Imaging Specialist"
+          ]
+        },
+        {
+          "name": "Mental Health & Psychology",
+          "description": "Crucial compassionate field focusing on psychological therapies, emotional counseling, and psychiatric wellbeing.",
+          "careers": [
+            "Clinical Psychologist & Mental Health Counselor",
+            "Certified Career Counselor & Youth Coach"
+          ]
+        },
+        {
+          "name": "Biomedical & Genomic Research",
+          "description": "Cutting-edge scientific stream conducting breakthrough molecular biology research and vaccine discovery.",
+          "careers": [
+            "Biomedical & Vaccine Researcher",
+            "Geneticist & CRISPR Gene Editor"
+          ]
+        },
+        {
+          "name": "Physiotherapy & Sports Rehab",
+          "description": "Hands-on medical branch specializing in musculoskeletal biomechanics, pain alleviation, and sports injury recovery.",
+          "careers": [
+            "Physiotherapist & Sports Rehabilitation Lead"
+          ]
+        },
+        {
+          "name": "Pharmaceutical Science",
+          "description": "Drug discovery and formulation stream focused on pharmacology, clinical trials, and healthcare therapeutics.",
+          "careers": [
+            "Clinical Pharmacist & Formulation Scientist"
+          ]
+        },
+        {
+          "name": "Critical Nursing Care",
+          "description": "Frontline emergency healthcare discipline delivering vital patient monitoring, intensive care, and triage.",
+          "careers": [
+            "Registered Critical Care Nurse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business & Finance",
+      "icon": "📊",
+      "color": "#ff6b35",
+      "description": "For strategic visionaries, financial deal-makers, startup founders, and corporate leaders aiming for global impact.",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Which business activity gives you the greatest thrill?",
+          "options": [
+            {
+              "text": "Building a startup from an idea to a billion-dollar venture",
+              "streams": [
+                "Entrepreneurship & Startups",
+                "Product Leadership"
+              ]
+            },
+            {
+              "text": "Analyzing stock markets, valuation models, and closing huge deals",
+              "streams": [
+                "Investment Banking & Finance",
+                "Chartered Accountancy"
+              ]
+            },
+            {
+              "text": "Creating viral marketing campaigns that conquer consumer markets",
+              "streams": [
+                "Digital Marketing & Growth"
+              ]
+            },
+            {
+              "text": "Advising CEOs on corporate strategy and operational restructuring",
+              "streams": [
+                "Management Consulting",
+                "People & Culture Strategy"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "question": "When you look at a successful company, what do you analyze first?",
+          "options": [
+            {
+              "text": "Their financial balance sheet, profit margins, and cash flow multiples",
+              "streams": [
+                "Investment Banking & Finance",
+                "Chartered Accountancy"
+              ]
+            },
+            {
+              "text": "Their product roadmap, user retention rate, and market disruption",
+              "streams": [
+                "Product Leadership",
+                "Entrepreneurship & Startups"
+              ]
+            },
+            {
+              "text": "Their advertising creative, customer acquisition cost, and brand story",
+              "streams": [
+                "Digital Marketing & Growth"
+              ]
+            },
+            {
+              "text": "Their organizational culture, leadership talent, and team alignment",
+              "streams": [
+                "Management Consulting",
+                "People & Culture Strategy"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "question": "What is your superpower in team collaborations?",
+          "options": [
+            {
+              "text": "Pitching bold ideas convincingly and rallying people to take big risks",
+              "streams": [
+                "Entrepreneurship & Startups"
+              ]
+            },
+            {
+              "text": "Crunching complex financial numbers and spotting hidden risks",
+              "streams": [
+                "Investment Banking & Finance",
+                "Chartered Accountancy"
+              ]
+            },
+            {
+              "text": "Synthesizing market research into crisp, actionable business frameworks",
+              "streams": [
+                "Management Consulting",
+                "Product Leadership"
+              ]
+            },
+            {
+              "text": "Connecting with people, resolving conflicts, and unlocking their talent",
+              "streams": [
+                "People & Culture Strategy",
+                "Digital Marketing & Growth"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "question": "Which book or case study topic would you read first?",
+          "options": [
+            {
+              "text": "The Wall Street playbook on mega mergers, venture capital, and IPOs",
+              "streams": [
+                "Investment Banking & Finance"
+              ]
+            },
+            {
+              "text": "How Elon Musk, Steve Jobs, or Sam Altman launched disruptive empires",
+              "streams": [
+                "Entrepreneurship & Startups",
+                "Product Leadership"
+              ]
+            },
+            {
+              "text": "The psychology of viral brand positioning and consumer behaviour",
+              "streams": [
+                "Digital Marketing & Growth"
+              ]
+            },
+            {
+              "text": "McKinsey/BCG problem-solving strategies for transforming global giants",
+              "streams": [
+                "Management Consulting"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "question": "If you had 10 Crore rupees to invest, where would you deploy it?",
+          "options": [
+            {
+              "text": "Founding an innovative high-tech company with a brilliant founding team",
+              "streams": [
+                "Entrepreneurship & Startups"
+              ]
+            },
+            {
+              "text": "Diversifying across undervalued public equities, real estate, and private equity",
+              "streams": [
+                "Investment Banking & Finance",
+                "Chartered Accountancy"
+              ]
+            },
+            {
+              "text": "Scaling a direct-to-consumer brand with aggressive growth advertising",
+              "streams": [
+                "Digital Marketing & Growth",
+                "Product Leadership"
+              ]
+            },
+            {
+              "text": "Acquiring an underperforming business and revamping its management",
+              "streams": [
+                "Management Consulting"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "question": "What type of career environment appeals to you most?",
+          "options": [
+            {
+              "text": "Fast-paced startup garage or innovation incubator with limitless upside",
+              "streams": [
+                "Entrepreneurship & Startups"
+              ]
+            },
+            {
+              "text": "Global financial trading floor or prestigious investment banking boardroom",
+              "streams": [
+                "Investment Banking & Finance"
+              ]
+            },
+            {
+              "text": "Strategic advisory firm flying across countries to advise Fortune 500s",
+              "streams": [
+                "Management Consulting"
+              ]
+            },
+            {
+              "text": "Dynamic creative brand agency scaling viral digital campaigns",
+              "streams": [
+                "Digital Marketing & Growth",
+                "People & Culture Strategy"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "question": "How do you prefer to measure your career success?",
+          "options": [
+            {
+              "text": "Valuation of the company I founded and millions of customers served",
+              "streams": [
+                "Entrepreneurship & Startups",
+                "Product Leadership"
+              ]
+            },
+            {
+              "text": "Return on investment (ROI) generated and multi-crore deal portfolio",
+              "streams": [
+                "Investment Banking & Finance",
+                "Chartered Accountancy"
+              ]
+            },
+            {
+              "text": "Measurable revenue growth and market share conquered by my campaigns",
+              "streams": [
+                "Digital Marketing & Growth"
+              ]
+            },
+            {
+              "text": "The lasting organizational impact and leaders I developed",
+              "streams": [
+                "Management Consulting",
+                "People & Culture Strategy"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "question": "What is your ultimate executive leadership ambition?",
+          "options": [
+            {
+              "text": "Chief Executive Officer (CEO) / Founder of a global unicorn",
+              "streams": [
+                "Entrepreneurship & Startups",
+                "Product Leadership"
+              ]
+            },
+            {
+              "text": "Chief Financial Officer (CFO) / Managing Director at Top PE/VC Fund",
+              "streams": [
+                "Investment Banking & Finance",
+                "Chartered Accountancy"
+              ]
+            },
+            {
+              "text": "Chief Marketing Officer (CMO) shaping international brand culture",
+              "streams": [
+                "Digital Marketing & Growth"
+              ]
+            },
+            {
+              "text": "Senior Partner at Tier-1 Management Consulting Firm (MBB)",
+              "streams": [
+                "Management Consulting"
+              ]
+            }
+          ]
+        }
+      ],
+      "streams": [
+        {
+          "name": "Investment Banking & Finance",
+          "description": "High-powered corporate finance stream focused on financial modeling, M&A valuations, and private equity investments.",
+          "careers": [
+            "Investment Banker & Deal Lead",
+            "Chartered Accountant (CA)"
+          ]
+        },
+        {
+          "name": "Entrepreneurship & Startups",
+          "description": "Dynamic venture creation pathway focused on launching new businesses, fundraising, and scaling disruptive products.",
+          "careers": [
+            "Tech Startup Founder & Entrepreneur",
+            "Product Manager (Tech & Growth)"
+          ]
+        },
+        {
+          "name": "Management Consulting",
+          "description": "Elite advisory field solving complex strategic dilemmas for C-suite corporate leaders across industries.",
+          "careers": [
+            "Management Consultant & Strategy Advisor",
+            "Product Manager (Tech & Growth)"
+          ]
+        },
+        {
+          "name": "Digital Marketing & Growth",
+          "description": "Creative growth discipline mastering performance marketing, brand storytelling, and customer acquisition.",
+          "careers": [
+            "Digital Marketing Strategist & Brand Lead",
+            "Creative Brand Copywriter & Narrative Lead"
+          ]
+        },
+        {
+          "name": "Product Leadership",
+          "description": "Tech-business intersection orchestrating product roadmaps, agile teams, and data-driven user experiences.",
+          "careers": [
+            "Product Manager (Tech & Growth)",
+            "Tech Startup Founder & Entrepreneur"
+          ]
+        },
+        {
+          "name": "People & Culture Strategy",
+          "description": "Strategic talent domain building high-performance workplace culture, executive hiring, and people leadership.",
+          "careers": [
+            "Human Resources & Talent Leader",
+            "Corporate Executive Coach & Leadership Trainer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arts",
+      "name": "Arts, Design & Media",
+      "icon": "🎨",
+      "color": "#ff2d78",
+      "description": "For imaginative creators, visual artists, cinematographers, architects, and storytellers who bring ideas to life.",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Which creative medium lets your imagination express itself most freely?",
+          "options": [
+            {
+              "text": "Directing visual films, writing screenplays, and cinematic video editing",
+              "streams": [
+                "Filmmaking & Cinema",
+                "Creative Writing & Branding"
+              ]
+            },
+            {
+              "text": "Sculpting 3D game characters and virtual video game environments",
+              "streams": [
+                "Game Design & 3D Art",
+                "Architecture & Spaces"
+              ]
+            },
+            {
+              "text": "Designing runway couture, textile patterns, and fashion aesthetics",
+              "streams": [
+                "Fashion & Textile Design"
+              ]
+            },
+            {
+              "text": "Composing musical melodies, sound design, and studio mixing",
+              "streams": [
+                "Music Production & Audio"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "question": "What inspires your creative flow the most?",
+          "options": [
+            {
+              "text": "Captivating movies, cinematography lighting, and powerful human stories",
+              "streams": [
+                "Filmmaking & Cinema",
+                "Creative Writing & Branding"
+              ]
+            },
+            {
+              "text": "Interactive games, concept art, and virtual reality worlds",
+              "streams": [
+                "Game Design & 3D Art"
+              ]
+            },
+            {
+              "text": "Iconic architectural landmarks, interior light, and natural textures",
+              "streams": [
+                "Architecture & Spaces"
+              ]
+            },
+            {
+              "text": "Mesmerizing musical rhythms, sound textures, and acoustic chords",
+              "streams": [
+                "Music Production & Audio"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "question": "How do you react when you see a blank canvas or empty timeline?",
+          "options": [
+            {
+              "text": "Start scripting a dramatic visual narrative with intriguing characters",
+              "streams": [
+                "Filmmaking & Cinema",
+                "Creative Writing & Branding"
+              ]
+            },
+            {
+              "text": "Start blocking 3D meshes, lighting shaders, and game mechanics",
+              "streams": [
+                "Game Design & 3D Art"
+              ]
+            },
+            {
+              "text": "Sketch spatial elevations, floor plans, and sustainable material layouts",
+              "streams": [
+                "Architecture & Spaces"
+              ]
+            },
+            {
+              "text": "Record a catchy bassline, chord progression, or synthesized beat",
+              "streams": [
+                "Music Production & Audio"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "question": "Which award or accolade would mean the world to you?",
+          "options": [
+            {
+              "text": "Winning an Oscar for Best Director or Cannes Film Palme d'Or",
+              "streams": [
+                "Filmmaking & Cinema"
+              ]
+            },
+            {
+              "text": "Game of the Year award for an iconic AAA or indie title",
+              "streams": [
+                "Game Design & 3D Art"
+              ]
+            },
+            {
+              "text": "Pritzker Architecture Prize for an iconic sustainable building",
+              "streams": [
+                "Architecture & Spaces"
+              ]
+            },
+            {
+              "text": "Grammy Award for Album of the Year or Best Score Soundtrack",
+              "streams": [
+                "Music Production & Audio"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "question": "Which software suite would you be excited to spend 8 hours a day mastering?",
+          "options": [
+            {
+              "text": "DaVinci Resolve, Adobe Premiere Pro, and Final Draft",
+              "streams": [
+                "Filmmaking & Cinema",
+                "Creative Writing & Branding"
+              ]
+            },
+            {
+              "text": "Unreal Engine 5, Blender, Maya, and ZBrush",
+              "streams": [
+                "Game Design & 3D Art"
+              ]
+            },
+            {
+              "text": "AutoCAD, Revit, Rhino, and 3ds Max",
+              "streams": [
+                "Architecture & Spaces"
+              ]
+            },
+            {
+              "text": "Ableton Live, Logic Pro, ProTools, and Serum synthesizer",
+              "streams": [
+                "Music Production & Audio"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "question": "What is the primary message you want your art to communicate?",
+          "options": [
+            {
+              "text": "Deep emotional empathy and exposing universal human truths",
+              "streams": [
+                "Filmmaking & Cinema",
+                "Creative Writing & Branding"
+              ]
+            },
+            {
+              "text": "A sense of wonder, adrenaline, and playful exploration",
+              "streams": [
+                "Game Design & 3D Art"
+              ]
+            },
+            {
+              "text": "Harmony between human dwellings, natural light, and ecology",
+              "streams": [
+                "Architecture & Spaces",
+                "Fashion & Textile Design"
+              ]
+            },
+            {
+              "text": "Raw energy, transcendent rhythm, and soulful transcendence",
+              "streams": [
+                "Music Production & Audio"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "question": "What kind of workspace stimulates your creativity?",
+          "options": [
+            {
+              "text": "Bustling film production set with cameras, actors, and lighting rigs",
+              "streams": [
+                "Filmmaking & Cinema"
+              ]
+            },
+            {
+              "text": "High-end gaming workstation with multi-monitors and drawing tablets",
+              "streams": [
+                "Game Design & 3D Art"
+              ]
+            },
+            {
+              "text": "Sunlit architectural drafting studio with miniature physical models",
+              "streams": [
+                "Architecture & Spaces"
+              ]
+            },
+            {
+              "text": "Acoustically treated music recording studio with vintage synthesizers",
+              "streams": [
+                "Music Production & Audio"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "question": "How do you view the relationship between art and technology?",
+          "options": [
+            {
+              "text": "Technology is the ultimate canvas to bring bold cinematic dreams alive",
+              "streams": [
+                "Filmmaking & Cinema",
+                "Game Design & 3D Art"
+              ]
+            },
+            {
+              "text": "Interactive 3D technology transforms passive viewers into active heroes",
+              "streams": [
+                "Game Design & 3D Art"
+              ]
+            },
+            {
+              "text": "Parametric algorithms allow us to build organic, eco-friendly buildings",
+              "streams": [
+                "Architecture & Spaces"
+              ]
+            },
+            {
+              "text": "Digital synthesis creates sounds never before heard in human history",
+              "streams": [
+                "Music Production & Audio"
+              ]
+            }
+          ]
+        }
+      ],
+      "streams": [
+        {
+          "name": "Game Design & 3D Art",
+          "description": "Thrilling creative-tech stream crafting immersive 3D games, visual effects, and virtual reality experiences.",
+          "careers": [
+            "Game Designer & 3D Environment Artist",
+            "UI/UX Product Designer"
+          ]
+        },
+        {
+          "name": "Filmmaking & Cinema",
+          "description": "Visual storytelling discipline directing feature films, cinematography, and compelling screen narratives.",
+          "careers": [
+            "Film Director & Cinematographer",
+            "Creative Brand Copywriter & Narrative Lead"
+          ]
+        },
+        {
+          "name": "Architecture & Spaces",
+          "description": "Mastery of physical spaces, sustainable construction, urban landmarks, and spatial aesthetics.",
+          "careers": [
+            "Architect & Sustainable Space Designer"
+          ]
+        },
+        {
+          "name": "Music Production & Audio",
+          "description": "Sonic arts domain composing film soundtracks, studio albums, mixing, and spatial audio engineering.",
+          "careers": [
+            "Music Producer & Audio Engineer"
+          ]
+        },
+        {
+          "name": "Fashion & Textile Design",
+          "description": "Haute couture and apparel innovation stream setting global runway aesthetics and sustainable textiles.",
+          "careers": [
+            "Fashion Designer & Haute Couture Stylist"
+          ]
+        },
+        {
+          "name": "Creative Writing & Branding",
+          "description": "Literary and advertising domain crafting persuasive stories, scripts, and unforgettable brand voices.",
+          "careers": [
+            "Creative Brand Copywriter & Narrative Lead"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "name": "Science & Deep Research",
+      "icon": "🔬",
+      "color": "#a855f7",
+      "description": "For relentless truth-seekers, quantum physicists, space explorers, and laboratory researchers expanding the frontiers of knowledge.",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Which fundamental mystery of the universe do you want to unravel?",
+          "options": [
+            {
+              "text": "How black holes, dark matter, and galaxies formed after the Big Bang",
+              "streams": [
+                "Astrophysics & Space Exploration",
+                "Quantum Physics"
+              ]
+            },
+            {
+              "text": "Harnessing quantum superposition to compute what supercomputers cannot",
+              "streams": [
+                "Quantum Physics",
+                "Materials & Nanotechnology"
+              ]
+            },
+            {
+              "text": "Reprogramming biological DNA with CRISPR to cure hereditary disorders",
+              "streams": [
+                "Genetics & Bioengineering"
+              ]
+            },
+            {
+              "text": "Restoring oceanic coral reefs and simulating global climate systems",
+              "streams": [
+                "Ecology & Marine Science"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "question": "What is your philosophy regarding scientific discovery?",
+          "options": [
+            {
+              "text": "Theoretical math and astronomical observations reveal the cosmic blueprint",
+              "streams": [
+                "Astrophysics & Space Exploration",
+                "Quantum Physics"
+              ]
+            },
+            {
+              "text": "Atomic manipulation of matter opens the door to unlimited clean energy",
+              "streams": [
+                "Materials & Nanotechnology",
+                "Quantum Physics"
+              ]
+            },
+            {
+              "text": "Deciphering cellular biology allows us to safeguard living organisms",
+              "streams": [
+                "Genetics & Bioengineering",
+                "Ecology & Marine Science"
+              ]
+            },
+            {
+              "text": "Data-driven climate science is crucial for the survival of planet Earth",
+              "streams": [
+                "Ecology & Marine Science"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "question": "Which research tool would you love to operate?",
+          "options": [
+            {
+              "text": "James Webb Space Telescope or Giant Metrewave Radio Telescope (GMRT)",
+              "streams": [
+                "Astrophysics & Space Exploration"
+              ]
+            },
+            {
+              "text": "Dilution cryostats cooling quantum qubits to near absolute zero (-273°C)",
+              "streams": [
+                "Quantum Physics"
+              ]
+            },
+            {
+              "text": "Transmission Electron Microscope (TEM) seeing individual atom columns",
+              "streams": [
+                "Materials & Nanotechnology"
+              ]
+            },
+            {
+              "text": "Next-Generation Gene Sequencer or deep-sea oceanographic ROV",
+              "streams": [
+                "Genetics & Bioengineering",
+                "Ecology & Marine Science"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "question": "How do you handle experiments that fail repeatedly?",
+          "options": [
+            {
+              "text": "Re-derive mathematical equations and test alternate theoretical models",
+              "streams": [
+                "Astrophysics & Space Exploration",
+                "Quantum Physics"
+              ]
+            },
+            {
+              "text": "Change material synthesis variables systematically until crystals form",
+              "streams": [
+                "Materials & Nanotechnology"
+              ]
+            },
+            {
+              "text": "Refine biological PCR primers and re-isolate cell cultures patiently",
+              "streams": [
+                "Genetics & Bioengineering"
+              ]
+            },
+            {
+              "text": "Collect larger ecological sample sets across diverse environmental habitats",
+              "streams": [
+                "Ecology & Marine Science"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "question": "Which scientific milestone would you be proudest to author?",
+          "options": [
+            {
+              "text": "First verified discovery of biosignatures on an exoplanet",
+              "streams": [
+                "Astrophysics & Space Exploration"
+              ]
+            },
+            {
+              "text": "First fault-tolerant 1,000-qubit quantum supercomputer",
+              "streams": [
+                "Quantum Physics"
+              ]
+            },
+            {
+              "text": "Room-temperature ambient superconductor revolutionizing world power grids",
+              "streams": [
+                "Materials & Nanotechnology"
+              ]
+            },
+            {
+              "text": "CRISPR gene therapy providing permanent immunity to major pathogens",
+              "streams": [
+                "Genetics & Bioengineering",
+                "Ecology & Marine Science"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "question": "What type of scientific literature do you enjoy reading most?",
+          "options": [
+            {
+              "text": "Astrophysical Journal papers on gravitational waves and cosmology",
+              "streams": [
+                "Astrophysics & Space Exploration"
+              ]
+            },
+            {
+              "text": "Physical Review Letters on quantum entanglement and qubits",
+              "streams": [
+                "Quantum Physics"
+              ]
+            },
+            {
+              "text": "Nature Materials / ACS Nano on graphene and energy storage",
+              "streams": [
+                "Materials & Nanotechnology"
+              ]
+            },
+            {
+              "text": "Cell and Nature Genetics on molecular genome editing",
+              "streams": [
+                "Genetics & Bioengineering",
+                "Ecology & Marine Science"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "question": "Where do you envision your primary research laboratory?",
+          "options": [
+            {
+              "text": "High-altitude astronomical observatory or national space agency (ISRO/NASA)",
+              "streams": [
+                "Astrophysics & Space Exploration"
+              ]
+            },
+            {
+              "text": "Sub-Kelvin cryogenic quantum lab at a premier research institute (TIFR/IISc)",
+              "streams": [
+                "Quantum Physics"
+              ]
+            },
+            {
+              "text": "Nanotechnology cleanroom synthesizing novel 2D materials",
+              "streams": [
+                "Materials & Nanotechnology"
+              ]
+            },
+            {
+              "text": "Ocean research vessel sailing the high seas or molecular genomics institute",
+              "streams": [
+                "Ecology & Marine Science",
+                "Genetics & Bioengineering"
+              ]
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "question": "What is your primary scientific ambition in life?",
+          "options": [
+            {
+              "text": "Win a Nobel Prize in Physics for answering fundamental questions of existence",
+              "streams": [
+                "Astrophysics & Space Exploration",
+                "Quantum Physics"
+              ]
+            },
+            {
+              "text": "Build transformative hardware that ushers humanity into the quantum computing era",
+              "streams": [
+                "Quantum Physics",
+                "Materials & Nanotechnology"
+              ]
+            },
+            {
+              "text": "Pioneer biomedical genetic cures that eradicate devastating human diseases",
+              "streams": [
+                "Genetics & Bioengineering"
+              ]
+            },
+            {
+              "text": "Save endangered ecosystems and steer global climate toward equilibrium",
+              "streams": [
+                "Ecology & Marine Science"
+              ]
+            }
+          ]
+        }
+      ],
+      "streams": [
+        {
+          "name": "Astrophysics & Space Exploration",
+          "description": "Cosmological research stream investigating stars, black holes, exoplanets, and deep space telemetry.",
+          "careers": [
+            "Astrophysicist & Deep Space Researcher",
+            "Aerospace & Rocket Propulsion Engineer"
+          ]
+        },
+        {
+          "name": "Quantum Physics",
+          "description": "Frontier research discipline advancing quantum computing, entanglement, and atomic physics.",
+          "careers": [
+            "Quantum Computing Research Scientist",
+            "Astrophysicist & Deep Space Researcher"
+          ]
+        },
+        {
+          "name": "Genetics & Bioengineering",
+          "description": "Revolutionary biological domain manipulating genetic codes with CRISPR for cures and crop resilience.",
+          "careers": [
+            "Geneticist & CRISPR Gene Editor",
+            "Biomedical & Vaccine Researcher"
+          ]
+        },
+        {
+          "name": "Materials & Nanotechnology",
+          "description": "Advanced physical chemistry stream creating 2D materials, superconductors, and smart nanomaterials.",
+          "careers": [
+            "Materials Scientist & Nanotech Pioneer",
+            "Renewable Energy & EV Battery Engineer"
+          ]
+        },
+        {
+          "name": "Ecology & Marine Science",
+          "description": "Planetary research branch dedicated to oceanography, climate simulation, and biodiversity conservation.",
+          "careers": [
+            "Marine Biologist & Coral Conservationist",
+            "Environmental Scientist & Climate Modeler"
+          ]
+        }
+      ]
+    }
+  ]
+}
