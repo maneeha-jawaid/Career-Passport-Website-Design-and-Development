@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" width="100%" height="100%">
+  <defs>
+    <linearGradient id="adm_resume_guide" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00ff88;stop-opacity:0.35" />
+      <stop offset="100%" style="stop-color:#00d4ff;stop-opacity:0.25" />
+    </linearGradient>
+    <linearGradient id="g_resume_guide" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00ff88;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00d4ff;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="240" rx="18" fill="#0c1222"/>
+  <rect width="800" height="240" rx="18" fill="url(#adm_resume_guide)"/>
+  <rect width="800" height="240" rx="18" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>
+  
+  <circle cx="680" cy="120" r="80" fill="#131d38" stroke="url(#g_resume_guide)" stroke-width="3"/>
+  <text x="680" y="138" font-size="56" text-anchor="middle" dominant-baseline="middle">📝</text>
+  
+  <text x="50" y="90" font-family="'Orbitron', sans-serif" font-size="24" font-weight="900" fill="#ffffff">📄 ATS RESUME &amp; CV MASTERCLASS</text>
+  <text x="50" y="130" font-family="'Poppins', sans-serif" font-size="15" fill="rgba(255,255,255,0.85)">Building 1-Page High-Impact Tech Resumes</text>
+  <text x="50" y="170" font-family="'Poppins', sans-serif" font-size="13" font-weight="600" fill="#00ff88">🇵🇰 Official Pakistan Career Passport Guide • 100% Free</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg_mobile_dev" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:0.25" />
+      <stop offset="50%" style="stop-color:#0f172a;stop-opacity:0.95" />
+      <stop offset="100%" style="stop-color:#10b981;stop-opacity:0.2" />
+    </linearGradient>
+    <linearGradient id="grad_mobile_dev" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#10b981;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="glow_mobile_dev" cx="75%" cy="40%" r="60%">
+      <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:0.45" />
+      <stop offset="100%" style="stop-color:#00d4ff;stop-opacity:0" />
+    </radialGradient>
+    <filter id="shadow_mobile_dev">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#00d4ff" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  
+  <!-- Card Background -->
+  <rect width="600" height="300" fill="url(#bg_mobile_dev)"/>
+  <rect width="600" height="300" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="2"/>
+  
+  <!-- Radiant Ambient Glow -->
+  <circle cx="450" cy="120" r="140" fill="url(#glow_mobile_dev)"/>
+  
+  <!-- Cyber Grid / Tech Circuit Patterns -->
+  <path d="M 0,50 L 600,50 M 0,100 L 600,100 M 0,150 L 600,150 M 0,200 L 600,200 M 0,250 L 600,250" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+  <path d="M 100,0 L 100,300 M 200,0 L 200,300 M 300,0 L 300,300 M 400,0 L 400,300 M 500,0 L 500,300" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+  
+  <!-- Futuristic Circuit Lines -->
+  <path d="M 30,220 L 120,220 L 160,260 L 340,260" fill="none" stroke="#00d4ff" stroke-width="2" opacity="0.4"/>
+  <circle cx="340" cy="260" r="4" fill="#00d4ff"/>
+  <circle cx="30" cy="220" r="4" fill="#00d4ff"/>
+
+  <path d="M 40,40 L 90,40 L 130,80 L 220,80" fill="none" stroke="#10b981" stroke-width="1.5" opacity="0.4"/>
+  
+  <!-- Decorative Circles -->
+  <circle cx="480" cy="150" r="85" fill="none" stroke="#00d4ff" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.35"/>
+  <circle cx="480" cy="150" r="110" fill="none" stroke="#10b981" stroke-width="1" stroke-dasharray="4 8" opacity="0.25"/>
+
+  <!-- Main Centralized Floating Badge -->
+  <g filter="url(#shadow_mobile_dev)">
+    <circle cx="470" cy="150" r="62" fill="#0d1424" stroke="url(#grad_mobile_dev)" stroke-width="3"/>
+    <text x="470" y="168" font-size="52" text-anchor="middle" dominant-baseline="middle">📱</text>
+  </g>
+
+  <!-- Left Content Block -->
+  <rect x="36" y="55" width="130" height="28" rx="14" fill="rgba(255,255,255,0.08)" stroke="#00d4ff" stroke-width="1"/>
+  <text x="101" y="73" font-family="'Orbitron', 'Poppins', sans-serif" font-size="11" font-weight="700" fill="#00d4ff" text-anchor="middle" letter-spacing="1">TECHNOLOGY</text>
+
+  <text x="36" y="125" font-family="'Orbitron', sans-serif" font-size="22" font-weight="900" fill="#ffffff" letter-spacing="0.5">Mobile App Dev</text>
+  
+
+  <!-- Pakistan Flag Badge -->
+  <g transform="translate(36, 175)">
+    <rect width="180" height="30" rx="15" fill="rgba(0,255,136,0.1)" stroke="#00ff88" stroke-width="1"/>
+    <text x="14" y="19" font-size="14">🇵🇰</text>
+    <text x="36" y="20" font-family="'Poppins', sans-serif" font-size="11" font-weight="600" fill="#00ff88">CAREER ROADMAP</text>
+  </g>
+</svg>
